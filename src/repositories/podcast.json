@@ -1,0 +1,20 @@
+[
+        {
+        "podcastName": "CursoemVideo",
+        "episode": "Vale a Pena Entrar no Mercado de TI?",
+       " videoId": "KwFrvsnxPW0",
+        "category": ["tecnologia", "educação"]
+      },
+      {
+        "podcastName": "CursoemVideo",
+        "episode": "Curso Grátis de Inteligência Artificial - @CursoemVideo IA",
+       " videoId": "70z3vC9mgzo",
+        "category": ["tecnologia", "educação"]
+      },
+       {
+        "podcastName": "node",
+        "episode": "Curso de Nodejs - node",
+       " videoId": "70z3vC9mgzo",
+        "category": ["tecnologia", "educação"]
+      }
+    ]
